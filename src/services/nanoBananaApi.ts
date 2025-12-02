@@ -39,8 +39,7 @@ export async function generateEmoji(imageFile: File): Promise<string> {
 - White background
 - Exaggerated expressions (extremely shocked/judgemental/lazy based on the photo)
 - Cute doodle accessories around the head (sweat drops, question marks, or sparkles)
-- Handwritten text at the bottom with options like 'Hurry up / Tired / Observing from the shadows'
-- Messy and funny text style
+- NO text or words at the bottom
 - Black line art with occasional pops of bright colors (yellow, pink, light blue) for decorative elements
 - Hand-drawn, slightly wobbly lines with varying thickness`;
 

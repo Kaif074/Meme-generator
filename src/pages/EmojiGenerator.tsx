@@ -116,14 +116,8 @@ export default function EmojiGenerator() {
     <div className="min-h-screen bg-background p-4 xl:p-8">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-8 xl:mb-12">
-          <h1 className="text-3xl xl:text-5xl font-bold mb-3 xl:mb-4 handwritten flex items-center justify-center gap-2 xl:gap-3">
-            <Sparkles className="w-8 h-8 xl:w-12 xl:h-12 text-doodle-yellow" />
-            Emoji Generator
-            <Sparkles className="w-8 h-8 xl:w-12 xl:h-12 text-doodle-pink" />
-          </h1>
-          <p className="text-base xl:text-lg text-muted-foreground max-w-2xl mx-auto">
-            Transform your photos into fun, hand-drawn emoji stickers with exaggerated expressions!
-          </p>
+          <h1 className="text-3xl xl:text-5xl font-bold mb-3 xl:mb-4 handwritten flex items-center justify-center gap-2 xl:gap-3">Meme Generator</h1>
+          <p className="text-base xl:text-lg text-muted-foreground max-w-2xl mx-auto">Transform your photos into fun, hand-drawn memes with exaggerated expressions!</p>
         </div>
 
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-6 xl:gap-8">
@@ -204,13 +198,8 @@ export default function EmojiGenerator() {
 
           <Card className="doodle-shadow">
             <CardHeader>
-              <CardTitle className="handwritten flex items-center gap-2">
-                <Sparkles className="w-5 h-5 text-doodle-pink" />
-                Your Emoji
-              </CardTitle>
-              <CardDescription>
-                Your generated emoji will appear here
-              </CardDescription>
+              <CardTitle className="handwritten flex items-center gap-2">Your Meme</CardTitle>
+              <CardDescription>Your generated meme will appear here</CardDescription>
             </CardHeader>
             <CardContent>
               {isGenerating ? (
@@ -219,9 +208,7 @@ export default function EmojiGenerator() {
                     <Loader2 className="w-16 h-16 text-primary animate-spin" />
                     <Sparkles className="w-6 h-6 text-doodle-yellow absolute -top-2 -right-2 animate-pulse" />
                   </div>
-                  <p className="text-base text-muted-foreground handwritten">
-                    Creating your emoji...
-                  </p>
+                  <p className="text-base text-muted-foreground handwritten">Creating your meme...</p>
                   <p className="text-sm text-muted-foreground text-center">
                     This may take up to 5 minutes
                   </p>
