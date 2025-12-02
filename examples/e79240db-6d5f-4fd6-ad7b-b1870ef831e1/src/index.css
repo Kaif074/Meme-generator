@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.look-up .eyes {
+  top: 24px;
+}
+
+.look-down .eyes {
+  top: 42px;
+}
+
+.look-left .left-eye {
+  left: 40px;
+}
+
+.look-left .right-eye {
+  left: 140px;
+}
+
+.look-right .left-eye {
+  left: 60px;
+}
+
+.look-right .right-eye {
+  left: 160px;
+}
+
+.group:hover .eye {
+  height: 5px;
+  border-radius: 0;
+}
+
+.group:hover .eyes {
+  top: 45px;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
